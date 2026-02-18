@@ -1,0 +1,527 @@
+{"time": "2026-02-17 13:33:21,404", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-17 13:33:21,484", "level": "INFO", "message": "Picked job: 3ab80a57-1d2e-4daf-9e06-03c261daf167"}
+{"time": "2026-02-17 13:33:21,486", "level": "INFO", "message": "Fetching URL for job 3ab80a57-1d2e-4daf-9e06-03c261daf167"}
+{"time": "2026-02-17 13:33:22,196", "level": "INFO", "message": "URL fetched successfully for job 3ab80a57-1d2e-4daf-9e06-03c261daf167"}
+{"time": "2026-02-17 13:33:22,201", "level": "INFO", "message": "RAG context snippets found: 3 for job 3ab80a57-1d2e-4daf-9e06-03c261daf167"}
+{"time": "2026-02-17 13:33:22,203", "level": "INFO", "message": "Sending LLM request for job 3ab80a57-1d2e-4daf-9e06-03c261daf167"}
+{"time": "2026-02-17 13:33:22,204", "level": "INFO", "message": "LLM response received for job 3ab80a57-1d2e-4daf-9e06-03c261daf167"}
+{"time": "2026-02-17 13:33:22,209", "level": "INFO", "message": "Schema validated for job 3ab80a57-1d2e-4daf-9e06-03c261daf167"}
+{"time": "2026-02-17 13:33:22,213", "level": "INFO", "message": "Job COMPLETED successfully: 3ab80a57-1d2e-4daf-9e06-03c261daf167"}
+{"time": "2026-02-17 13:39:50,885", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-17 13:39:50,953", "level": "INFO", "message": "Picked job: 5923ef85-fd2b-4ee0-a5a3-31b45334e788"}
+{"time": "2026-02-17 13:39:50,954", "level": "INFO", "message": "Fetching URL for job 5923ef85-fd2b-4ee0-a5a3-31b45334e788"}
+{"time": "2026-02-17 13:39:52,641", "level": "INFO", "message": "URL fetched successfully for job https://en.wikipedia.org/wiki/Nvidia"}
+{"time": "2026-02-17 13:39:52,644", "level": "INFO", "message": "URL fetched successfully for job 5923ef85-fd2b-4ee0-a5a3-31b45334e788"}
+{"time": "2026-02-17 13:39:52,647", "level": "INFO", "message": "RAG context snippets found: 3 for job 5923ef85-fd2b-4ee0-a5a3-31b45334e788"}
+{"time": "2026-02-17 13:39:52,648", "level": "INFO", "message": "Sending LLM request for job 5923ef85-fd2b-4ee0-a5a3-31b45334e788"}
+{"time": "2026-02-17 13:39:52,649", "level": "INFO", "message": "LLM response received for job 5923ef85-fd2b-4ee0-a5a3-31b45334e788"}
+{"time": "2026-02-17 13:39:52,653", "level": "INFO", "message": "Schema validated for job 5923ef85-fd2b-4ee0-a5a3-31b45334e788"}
+{"time": "2026-02-17 13:39:52,657", "level": "INFO", "message": "Job COMPLETED successfully: 5923ef85-fd2b-4ee0-a5a3-31b45334e788"}
+{"time": "2026-02-17 13:43:48,140", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-17 13:43:48,204", "level": "INFO", "message": "Picked job: bd247577-7bc3-4b53-a17a-4bc058913000"}
+{"time": "2026-02-17 13:43:48,206", "level": "INFO", "message": "Fetching URL for job bd247577-7bc3-4b53-a17a-4bc058913000"}
+{"time": "2026-02-17 13:43:50,854", "level": "INFO", "message": "URL fetched successfully for job bd247577-7bc3-4b53-a17a-4bc058913000"}
+{"time": "2026-02-17 13:43:50,884", "level": "INFO", "message": "RAG context snippets found: 3 for job bd247577-7bc3-4b53-a17a-4bc058913000"}
+{"time": "2026-02-17 13:43:50,885", "level": "INFO", "message": "Sending LLM request for job bd247577-7bc3-4b53-a17a-4bc058913000"}
+{"time": "2026-02-17 13:43:50,886", "level": "INFO", "message": "LLM response received for job bd247577-7bc3-4b53-a17a-4bc058913000"}
+{"time": "2026-02-17 13:43:50,891", "level": "INFO", "message": "Schema validated for job bd247577-7bc3-4b53-a17a-4bc058913000"}
+{"time": "2026-02-17 13:43:50,918", "level": "INFO", "message": "Job COMPLETED successfully: bd247577-7bc3-4b53-a17a-4bc058913000"}
+{"time": "2026-02-17 13:45:30,287", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-17 13:45:30,360", "level": "INFO", "message": "Picked job: db2a2746-e3c2-4973-8967-157ee6ad6e10"}
+{"time": "2026-02-17 13:45:30,361", "level": "INFO", "message": "Fetching URL for job db2a2746-e3c2-4973-8967-157ee6ad6e10"}
+{"time": "2026-02-17 13:45:31,427", "level": "INFO", "message": "URL fetched successfully for job db2a2746-e3c2-4973-8967-157ee6ad6e10"}
+{"time": "2026-02-17 13:45:31,445", "level": "INFO", "message": "RAG context snippets found: 3 for job db2a2746-e3c2-4973-8967-157ee6ad6e10"}
+{"time": "2026-02-17 13:45:31,447", "level": "INFO", "message": "Sending LLM request for job db2a2746-e3c2-4973-8967-157ee6ad6e10"}
+{"time": "2026-02-17 13:45:31,449", "level": "INFO", "message": "LLM response received for job db2a2746-e3c2-4973-8967-157ee6ad6e10"}
+{"time": "2026-02-17 13:45:31,456", "level": "INFO", "message": "Schema validated for job db2a2746-e3c2-4973-8967-157ee6ad6e10"}
+{"time": "2026-02-17 13:45:31,463", "level": "INFO", "message": "Job COMPLETED successfully: db2a2746-e3c2-4973-8967-157ee6ad6e10"}
+{"time": "2026-02-17 13:54:46,362", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-17 13:54:46,421", "level": "INFO", "message": "Picked job: 31cb52a3-2997-425a-ab15-65c3c8f4a12c"}
+{"time": "2026-02-17 13:54:46,424", "level": "INFO", "message": "Fetching URL for job 31cb52a3-2997-425a-ab15-65c3c8f4a12c"}
+{"time": "2026-02-17 13:54:50,232", "level": "INFO", "message": "URL fetched successfully for job 31cb52a3-2997-425a-ab15-65c3c8f4a12c"}
+{"time": "2026-02-17 13:54:50,255", "level": "INFO", "message": "RAG context snippets found: 3 for job 31cb52a3-2997-425a-ab15-65c3c8f4a12c"}
+{"time": "2026-02-17 13:54:50,257", "level": "INFO", "message": "Sending LLM request for job 31cb52a3-2997-425a-ab15-65c3c8f4a12c"}
+{"time": "2026-02-17 13:54:50,259", "level": "INFO", "message": "LLM response received for job 31cb52a3-2997-425a-ab15-65c3c8f4a12c"}
+{"time": "2026-02-17 13:54:50,265", "level": "INFO", "message": "Schema validated for job 31cb52a3-2997-425a-ab15-65c3c8f4a12c"}
+{"time": "2026-02-17 13:54:50,274", "level": "INFO", "message": "Job COMPLETED successfully: 31cb52a3-2997-425a-ab15-65c3c8f4a12c"}
+{"time": "2026-02-17 19:00:03,645", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-17 19:00:03,744", "level": "INFO", "message": "Picked job: 2be109e4-454e-4721-b0ca-28cf31a4217c"}
+{"time": "2026-02-17 19:00:03,746", "level": "INFO", "message": "Fetching URL for job 2be109e4-454e-4721-b0ca-28cf31a4217c"}
+{"time": "2026-02-17 19:00:04,751", "level": "INFO", "message": "URL fetched successfully for job 2be109e4-454e-4721-b0ca-28cf31a4217c"}
+{"time": "2026-02-17 19:00:04,795", "level": "INFO", "message": "RAG context snippets found: 3 for job 2be109e4-454e-4721-b0ca-28cf31a4217c"}
+{"time": "2026-02-17 19:00:04,797", "level": "INFO", "message": "Sending LLM request for job 2be109e4-454e-4721-b0ca-28cf31a4217c"}
+{"time": "2026-02-17 19:00:04,798", "level": "INFO", "message": "LLM response received for job 2be109e4-454e-4721-b0ca-28cf31a4217c"}
+{"time": "2026-02-17 19:00:04,804", "level": "INFO", "message": "Schema validated for job 2be109e4-454e-4721-b0ca-28cf31a4217c"}
+{"time": "2026-02-17 19:00:04,816", "level": "INFO", "message": "Job COMPLETED successfully: 2be109e4-454e-4721-b0ca-28cf31a4217c"}
+{"time": "2026-02-17 20:17:54,824", "level": "INFO", "message": "Picked job: 7453c8d6-abd3-4f01-8bc0-eb0a319fb117"}
+{"time": "2026-02-17 20:17:54,876", "level": "INFO", "message": "RAG context snippets found: 3 for job 7453c8d6-abd3-4f01-8bc0-eb0a319fb117"}
+{"time": "2026-02-17 20:17:54,878", "level": "INFO", "message": "Sending LLM request for job 7453c8d6-abd3-4f01-8bc0-eb0a319fb117"}
+{"time": "2026-02-17 20:17:54,880", "level": "INFO", "message": "LLM response received for job 7453c8d6-abd3-4f01-8bc0-eb0a319fb117"}
+{"time": "2026-02-17 20:17:54,886", "level": "INFO", "message": "Schema validated for job 7453c8d6-abd3-4f01-8bc0-eb0a319fb117"}
+{"time": "2026-02-17 20:17:54,893", "level": "INFO", "message": "Job COMPLETED successfully: 7453c8d6-abd3-4f01-8bc0-eb0a319fb117"}
+{"time": "2026-02-17 20:22:27,839", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-17 20:22:27,918", "level": "INFO", "message": "Picked job: afc922ca-38f5-422d-a355-c031abdef7d9"}
+{"time": "2026-02-17 20:22:27,950", "level": "INFO", "message": "RAG context snippets found: 3 for job afc922ca-38f5-422d-a355-c031abdef7d9"}
+{"time": "2026-02-17 20:22:27,951", "level": "INFO", "message": "Sending LLM request for job afc922ca-38f5-422d-a355-c031abdef7d9"}
+{"time": "2026-02-17 20:22:27,951", "level": "ERROR", "message": "Job afc922ca-38f5-422d-a355-c031abdef7d9 error: name 'os' is not defined"}
+{"time": "2026-02-17 20:22:27,960", "level": "WARNING", "message": "Retrying job afc922ca-38f5-422d-a355-c031abdef7d9 after backoff..."}
+{"time": "2026-02-17 20:22:29,423", "level": "INFO", "message": "Picked job: afc922ca-38f5-422d-a355-c031abdef7d9"}
+{"time": "2026-02-17 20:22:29,453", "level": "INFO", "message": "RAG context snippets found: 3 for job afc922ca-38f5-422d-a355-c031abdef7d9"}
+{"time": "2026-02-17 20:22:29,455", "level": "INFO", "message": "Sending LLM request for job afc922ca-38f5-422d-a355-c031abdef7d9"}
+{"time": "2026-02-17 20:22:29,455", "level": "ERROR", "message": "Job afc922ca-38f5-422d-a355-c031abdef7d9 error: name 'os' is not defined"}
+{"time": "2026-02-17 20:22:29,463", "level": "WARNING", "message": "Retrying job afc922ca-38f5-422d-a355-c031abdef7d9 after backoff..."}
+{"time": "2026-02-17 20:22:32,108", "level": "INFO", "message": "Picked job: afc922ca-38f5-422d-a355-c031abdef7d9"}
+{"time": "2026-02-17 20:22:32,139", "level": "INFO", "message": "RAG context snippets found: 3 for job afc922ca-38f5-422d-a355-c031abdef7d9"}
+{"time": "2026-02-17 20:22:32,140", "level": "INFO", "message": "Sending LLM request for job afc922ca-38f5-422d-a355-c031abdef7d9"}
+{"time": "2026-02-17 20:22:32,140", "level": "ERROR", "message": "Job afc922ca-38f5-422d-a355-c031abdef7d9 error: name 'os' is not defined"}
+{"time": "2026-02-17 20:22:32,153", "level": "ERROR", "message": "Job moved to DLQ permanently: afc922ca-38f5-422d-a355-c031abdef7d9"}
+{"time": "2026-02-17 20:25:13,237", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-17 20:25:13,297", "level": "INFO", "message": "Picked job: 65db5427-d088-4490-bf89-0c8ae8962ebd"}
+{"time": "2026-02-17 20:25:13,408", "level": "INFO", "message": "RAG context snippets found: 3 for job 65db5427-d088-4490-bf89-0c8ae8962ebd"}
+{"time": "2026-02-17 20:25:13,410", "level": "INFO", "message": "Sending LLM request for job 65db5427-d088-4490-bf89-0c8ae8962ebd"}
+{"time": "2026-02-17 20:25:13,410", "level": "ERROR", "message": "Job 65db5427-d088-4490-bf89-0c8ae8962ebd error: GEMINI_API_KEY missing in .env"}
+{"time": "2026-02-17 20:25:13,439", "level": "WARNING", "message": "Retrying job 65db5427-d088-4490-bf89-0c8ae8962ebd after backoff..."}
+{"time": "2026-02-17 20:25:14,785", "level": "INFO", "message": "Picked job: 65db5427-d088-4490-bf89-0c8ae8962ebd"}
+{"time": "2026-02-17 20:25:14,818", "level": "INFO", "message": "RAG context snippets found: 3 for job 65db5427-d088-4490-bf89-0c8ae8962ebd"}
+{"time": "2026-02-17 20:25:14,819", "level": "INFO", "message": "Sending LLM request for job 65db5427-d088-4490-bf89-0c8ae8962ebd"}
+{"time": "2026-02-17 20:25:14,819", "level": "ERROR", "message": "Job 65db5427-d088-4490-bf89-0c8ae8962ebd error: GEMINI_API_KEY missing in .env"}
+{"time": "2026-02-17 20:25:14,824", "level": "WARNING", "message": "Retrying job 65db5427-d088-4490-bf89-0c8ae8962ebd after backoff..."}
+{"time": "2026-02-17 20:25:17,844", "level": "INFO", "message": "Picked job: 65db5427-d088-4490-bf89-0c8ae8962ebd"}
+{"time": "2026-02-17 20:25:17,874", "level": "INFO", "message": "RAG context snippets found: 3 for job 65db5427-d088-4490-bf89-0c8ae8962ebd"}
+{"time": "2026-02-17 20:25:17,875", "level": "INFO", "message": "Sending LLM request for job 65db5427-d088-4490-bf89-0c8ae8962ebd"}
+{"time": "2026-02-17 20:25:17,876", "level": "ERROR", "message": "Job 65db5427-d088-4490-bf89-0c8ae8962ebd error: GEMINI_API_KEY missing in .env"}
+{"time": "2026-02-17 20:25:17,881", "level": "ERROR", "message": "Job moved to DLQ permanently: 65db5427-d088-4490-bf89-0c8ae8962ebd"}
+{"time": "2026-02-17 20:27:01,077", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-17 20:27:01,140", "level": "INFO", "message": "Picked job: f58954f2-6ab1-48d7-9e4a-941f72b1389c"}
+{"time": "2026-02-17 20:27:01,172", "level": "INFO", "message": "RAG context snippets found: 3 for job f58954f2-6ab1-48d7-9e4a-941f72b1389c"}
+{"time": "2026-02-17 20:27:01,173", "level": "INFO", "message": "Sending LLM request for job f58954f2-6ab1-48d7-9e4a-941f72b1389c"}
+{"time": "2026-02-17 20:27:40,665", "level": "INFO", "message": "LLM response received for job f58954f2-6ab1-48d7-9e4a-941f72b1389c"}
+{"time": "2026-02-17 20:27:40,671", "level": "INFO", "message": "Schema validated for job f58954f2-6ab1-48d7-9e4a-941f72b1389c"}
+{"time": "2026-02-17 20:27:40,679", "level": "INFO", "message": "Job COMPLETED successfully: f58954f2-6ab1-48d7-9e4a-941f72b1389c"}
+{"time": "2026-02-17 23:20:58,180", "level": "INFO", "message": "\ud83d\ude80 Worker started and polling for jobs..."}
+{"time": "2026-02-17 23:20:58,185", "level": "INFO", "message": "\ud83d\udccc Picked job: ec9e57b4-47c9-441b-8db2-5078ea3c1049"}
+{"time": "2026-02-17 23:21:03,545", "level": "INFO", "message": "\u2705 Job COMPLETED successfully: ec9e57b4-47c9-441b-8db2-5078ea3c1049"}
+{"time": "2026-02-17 23:24:42,956", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-17 23:24:42,959", "level": "INFO", "message": "Picked job: e766f25c-1646-4b65-8144-3bcd97d37362"}
+{"time": "2026-02-17 23:24:44,986", "level": "INFO", "message": "URL fetched successfully for job e766f25c-1646-4b65-8144-3bcd97d37362"}
+{"time": "2026-02-17 23:25:00,950", "level": "INFO", "message": "Job COMPLETED successfully: e766f25c-1646-4b65-8144-3bcd97d37362"}
+{"time": "2026-02-18 11:21:38,364", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 11:21:38,373", "level": "INFO", "message": "Picked job: d0fe6f8b-2cef-4add-b138-8750834a28be"}
+{"time": "2026-02-18 11:21:39,883", "level": "INFO", "message": "URL fetched successfully for job d0fe6f8b-2cef-4add-b138-8750834a28be"}
+{"time": "2026-02-18 11:21:53,707", "level": "INFO", "message": "Job COMPLETED successfully: d0fe6f8b-2cef-4add-b138-8750834a28be"}
+{"time": "2026-02-18 12:43:21,131", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 12:43:21,136", "level": "INFO", "message": "Picked job: c4558bdb-72db-4b0f-8684-c2b34361237f"}
+{"time": "2026-02-18 12:43:22,146", "level": "INFO", "message": "URL fetched successfully for job c4558bdb-72db-4b0f-8684-c2b34361237f"}
+{"time": "2026-02-18 12:43:52,208", "level": "INFO", "message": "Job COMPLETED successfully: c4558bdb-72db-4b0f-8684-c2b34361237f"}
+{"time": "2026-02-18 12:55:50,667", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 12:55:50,667", "level": "INFO", "message": "Picked job: stuck-job-1771399550"}
+{"time": "2026-02-18 12:55:50,675", "level": "ERROR", "message": "Job stuck-job-1771399550 error: document too short after normalization"}
+{"time": "2026-02-18 12:55:50,681", "level": "WARNING", "message": "Retrying job stuck-job-1771399550 after backoff..."}
+{"time": "2026-02-18 12:55:53,140", "level": "INFO", "message": "Picked job: stuck-job-1771399550"}
+{"time": "2026-02-18 12:55:53,148", "level": "ERROR", "message": "Job stuck-job-1771399550 error: document too short after normalization"}
+{"time": "2026-02-18 12:55:53,156", "level": "WARNING", "message": "Retrying job stuck-job-1771399550 after backoff..."}
+{"time": "2026-02-18 12:55:57,222", "level": "INFO", "message": "Picked job: stuck-job-1771399550"}
+{"time": "2026-02-18 12:55:57,227", "level": "ERROR", "message": "Job stuck-job-1771399550 error: document too short after normalization"}
+{"time": "2026-02-18 12:55:57,232", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: stuck-job-1771399550"}
+{"time": "2026-02-18 12:56:33,258", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 12:56:33,258", "level": "INFO", "message": "Picked job: stuck-job-1771399591"}
+{"time": "2026-02-18 12:56:33,263", "level": "ERROR", "message": "Job stuck-job-1771399591 error: document too short after normalization"}
+{"time": "2026-02-18 12:56:33,268", "level": "WARNING", "message": "Retrying job stuck-job-1771399591 after backoff..."}
+{"time": "2026-02-18 12:56:35,551", "level": "INFO", "message": "Picked job: stuck-job-1771399591"}
+{"time": "2026-02-18 12:56:35,556", "level": "ERROR", "message": "Job stuck-job-1771399591 error: document too short after normalization"}
+{"time": "2026-02-18 12:56:35,561", "level": "WARNING", "message": "Retrying job stuck-job-1771399591 after backoff..."}
+{"time": "2026-02-18 12:56:40,052", "level": "INFO", "message": "Picked job: stuck-job-1771399591"}
+{"time": "2026-02-18 12:56:40,062", "level": "ERROR", "message": "Job stuck-job-1771399591 error: document too short after normalization"}
+{"time": "2026-02-18 12:56:40,067", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: stuck-job-1771399591"}
+{"time": "2026-02-18 12:57:38,104", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 12:57:38,104", "level": "INFO", "message": "Picked job: stuck-job-1771399656"}
+{"time": "2026-02-18 12:57:38,108", "level": "ERROR", "message": "Job stuck-job-1771399656 error: document too short after normalization"}
+{"time": "2026-02-18 12:57:38,112", "level": "WARNING", "message": "Retrying job stuck-job-1771399656 after backoff..."}
+{"time": "2026-02-18 12:57:40,831", "level": "INFO", "message": "Picked job: stuck-job-1771399656"}
+{"time": "2026-02-18 12:57:40,837", "level": "ERROR", "message": "Job stuck-job-1771399656 error: document too short after normalization"}
+{"time": "2026-02-18 12:57:40,842", "level": "WARNING", "message": "Retrying job stuck-job-1771399656 after backoff..."}
+{"time": "2026-02-18 12:57:45,439", "level": "INFO", "message": "Picked job: stuck-job-1771399656"}
+{"time": "2026-02-18 12:57:45,445", "level": "ERROR", "message": "Job stuck-job-1771399656 error: document too short after normalization"}
+{"time": "2026-02-18 12:57:45,452", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: stuck-job-1771399656"}
+{"time": "2026-02-18 12:59:43,523", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 12:59:43,524", "level": "INFO", "message": "Picked job: 511d4293-853c-461d-a0aa-84df441a05b5"}
+{"time": "2026-02-18 12:59:43,528", "level": "ERROR", "message": "Job 511d4293-853c-461d-a0aa-84df441a05b5 error: document too short after normalization"}
+{"time": "2026-02-18 12:59:43,533", "level": "WARNING", "message": "Retrying job 511d4293-853c-461d-a0aa-84df441a05b5 after backoff..."}
+{"time": "2026-02-18 12:59:45,987", "level": "INFO", "message": "Picked job: 511d4293-853c-461d-a0aa-84df441a05b5"}
+{"time": "2026-02-18 12:59:45,991", "level": "ERROR", "message": "Job 511d4293-853c-461d-a0aa-84df441a05b5 error: document too short after normalization"}
+{"time": "2026-02-18 12:59:45,996", "level": "WARNING", "message": "Retrying job 511d4293-853c-461d-a0aa-84df441a05b5 after backoff..."}
+{"time": "2026-02-18 12:59:50,775", "level": "INFO", "message": "Picked job: 511d4293-853c-461d-a0aa-84df441a05b5"}
+{"time": "2026-02-18 12:59:50,860", "level": "ERROR", "message": "Job 511d4293-853c-461d-a0aa-84df441a05b5 error: document too short after normalization"}
+{"time": "2026-02-18 12:59:50,868", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 511d4293-853c-461d-a0aa-84df441a05b5"}
+{"time": "2026-02-18 13:15:15,504", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 13:15:15,505", "level": "INFO", "message": "Picked job: 7a053d78-2c46-4a20-9284-bfe71fca994d"}
+{"time": "2026-02-18 13:15:15,516", "level": "ERROR", "message": "Job 7a053d78-2c46-4a20-9284-bfe71fca994d error: document too short after normalization"}
+{"time": "2026-02-18 13:15:15,518", "level": "WARNING", "message": "Retrying job 7a053d78-2c46-4a20-9284-bfe71fca994d after backoff..."}
+{"time": "2026-02-18 13:15:17,905", "level": "INFO", "message": "Picked job: 7a053d78-2c46-4a20-9284-bfe71fca994d"}
+{"time": "2026-02-18 13:15:17,910", "level": "ERROR", "message": "Job 7a053d78-2c46-4a20-9284-bfe71fca994d error: document too short after normalization"}
+{"time": "2026-02-18 13:15:17,912", "level": "WARNING", "message": "Retrying job 7a053d78-2c46-4a20-9284-bfe71fca994d after backoff..."}
+{"time": "2026-02-18 13:15:22,151", "level": "INFO", "message": "Picked job: 7a053d78-2c46-4a20-9284-bfe71fca994d"}
+{"time": "2026-02-18 13:15:22,155", "level": "ERROR", "message": "Job 7a053d78-2c46-4a20-9284-bfe71fca994d error: document too short after normalization"}
+{"time": "2026-02-18 13:15:22,158", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 7a053d78-2c46-4a20-9284-bfe71fca994d"}
+{"time": "2026-02-18 13:51:49,671", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 13:52:45,742", "level": "INFO", "message": "Picked job: 3d0f33e3-2f64-471b-8c02-ff539d608f7a"}
+{"time": "2026-02-18 13:52:45,910", "level": "ERROR", "message": "Job 3d0f33e3-2f64-471b-8c02-ff539d608f7a error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 13:52:45,925", "level": "WARNING", "message": "Retrying job 3d0f33e3-2f64-471b-8c02-ff539d608f7a after backoff..."}
+{"time": "2026-02-18 13:52:48,173", "level": "INFO", "message": "Picked job: 3d0f33e3-2f64-471b-8c02-ff539d608f7a"}
+{"time": "2026-02-18 13:52:48,197", "level": "ERROR", "message": "Job 3d0f33e3-2f64-471b-8c02-ff539d608f7a error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 13:52:48,199", "level": "WARNING", "message": "Retrying job 3d0f33e3-2f64-471b-8c02-ff539d608f7a after backoff..."}
+{"time": "2026-02-18 13:52:52,641", "level": "INFO", "message": "Picked job: 3d0f33e3-2f64-471b-8c02-ff539d608f7a"}
+{"time": "2026-02-18 13:52:52,705", "level": "ERROR", "message": "Job 3d0f33e3-2f64-471b-8c02-ff539d608f7a error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 13:52:52,709", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 3d0f33e3-2f64-471b-8c02-ff539d608f7a"}
+{"time": "2026-02-18 13:52:54,742", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 13:52:54,743", "level": "INFO", "message": "Picked job: 1d5ea345-fbe4-4536-b61a-463c7378dd63"}
+{"time": "2026-02-18 13:52:54,750", "level": "ERROR", "message": "Job 1d5ea345-fbe4-4536-b61a-463c7378dd63 error: document too short after normalization"}
+{"time": "2026-02-18 13:52:54,752", "level": "WARNING", "message": "Retrying job 1d5ea345-fbe4-4536-b61a-463c7378dd63 after backoff..."}
+{"time": "2026-02-18 13:52:56,956", "level": "INFO", "message": "Picked job: 1d5ea345-fbe4-4536-b61a-463c7378dd63"}
+{"time": "2026-02-18 13:52:56,961", "level": "ERROR", "message": "Job 1d5ea345-fbe4-4536-b61a-463c7378dd63 error: document too short after normalization"}
+{"time": "2026-02-18 13:52:57,040", "level": "WARNING", "message": "Retrying job 1d5ea345-fbe4-4536-b61a-463c7378dd63 after backoff..."}
+{"time": "2026-02-18 13:53:01,813", "level": "INFO", "message": "Picked job: 1d5ea345-fbe4-4536-b61a-463c7378dd63"}
+{"time": "2026-02-18 13:53:01,820", "level": "ERROR", "message": "Job 1d5ea345-fbe4-4536-b61a-463c7378dd63 error: document too short after normalization"}
+{"time": "2026-02-18 13:53:01,822", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 1d5ea345-fbe4-4536-b61a-463c7378dd63"}
+{"time": "2026-02-18 13:53:01,849", "level": "INFO", "message": "Picked job: 147d7340-2369-41a0-abc7-dde7cb086870"}
+{"time": "2026-02-18 13:53:01,853", "level": "ERROR", "message": "Job 147d7340-2369-41a0-abc7-dde7cb086870 error: document too short after normalization"}
+{"time": "2026-02-18 13:53:01,933", "level": "WARNING", "message": "Retrying job 147d7340-2369-41a0-abc7-dde7cb086870 after backoff..."}
+{"time": "2026-02-18 13:53:04,860", "level": "INFO", "message": "Picked job: 147d7340-2369-41a0-abc7-dde7cb086870"}
+{"time": "2026-02-18 13:53:04,862", "level": "ERROR", "message": "Job 147d7340-2369-41a0-abc7-dde7cb086870 error: document too short after normalization"}
+{"time": "2026-02-18 13:53:04,864", "level": "WARNING", "message": "Retrying job 147d7340-2369-41a0-abc7-dde7cb086870 after backoff..."}
+{"time": "2026-02-18 13:53:09,385", "level": "INFO", "message": "Picked job: 147d7340-2369-41a0-abc7-dde7cb086870"}
+{"time": "2026-02-18 13:53:09,393", "level": "ERROR", "message": "Job 147d7340-2369-41a0-abc7-dde7cb086870 error: document too short after normalization"}
+{"time": "2026-02-18 13:53:09,395", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 147d7340-2369-41a0-abc7-dde7cb086870"}
+{"time": "2026-02-18 13:53:09,425", "level": "INFO", "message": "Picked job: 08b4c2de-375f-40e5-bc01-9e8aa5f7bde0"}
+{"time": "2026-02-18 13:53:09,557", "level": "ERROR", "message": "Job 08b4c2de-375f-40e5-bc01-9e8aa5f7bde0 failed: Invalid JSON/schema: Expecting value: line 1 column 1 (char 0)"}
+{"time": "2026-02-18 13:53:09,559", "level": "WARNING", "message": "Retrying job 08b4c2de-375f-40e5-bc01-9e8aa5f7bde0 after backoff..."}
+{"time": "2026-02-18 13:53:12,028", "level": "INFO", "message": "Picked job: 08b4c2de-375f-40e5-bc01-9e8aa5f7bde0"}
+{"time": "2026-02-18 13:53:12,169", "level": "INFO", "message": "Job COMPLETED successfully: 08b4c2de-375f-40e5-bc01-9e8aa5f7bde0"}
+{"time": "2026-02-18 13:53:12,200", "level": "INFO", "message": "Picked job: 2ed2e367-eb8c-4feb-9ff0-b275d524c54e"}
+{"time": "2026-02-18 13:53:12,243", "level": "INFO", "message": "Job COMPLETED successfully: 2ed2e367-eb8c-4feb-9ff0-b275d524c54e"}
+{"time": "2026-02-18 13:59:48,779", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 13:59:48,780", "level": "INFO", "message": "Picked job: 1d621aa6-9e0d-4fa9-b7fa-4e927a1fb09d"}
+{"time": "2026-02-18 13:59:48,787", "level": "ERROR", "message": "Job 1d621aa6-9e0d-4fa9-b7fa-4e927a1fb09d error: document too short after normalization"}
+{"time": "2026-02-18 13:59:48,788", "level": "WARNING", "message": "Retrying job 1d621aa6-9e0d-4fa9-b7fa-4e927a1fb09d after backoff..."}
+{"time": "2026-02-18 13:59:51,328", "level": "INFO", "message": "Picked job: 1d621aa6-9e0d-4fa9-b7fa-4e927a1fb09d"}
+{"time": "2026-02-18 13:59:51,336", "level": "ERROR", "message": "Job 1d621aa6-9e0d-4fa9-b7fa-4e927a1fb09d error: document too short after normalization"}
+{"time": "2026-02-18 13:59:51,338", "level": "WARNING", "message": "Retrying job 1d621aa6-9e0d-4fa9-b7fa-4e927a1fb09d after backoff..."}
+{"time": "2026-02-18 13:59:55,907", "level": "INFO", "message": "Picked job: 1d621aa6-9e0d-4fa9-b7fa-4e927a1fb09d"}
+{"time": "2026-02-18 13:59:55,912", "level": "ERROR", "message": "Job 1d621aa6-9e0d-4fa9-b7fa-4e927a1fb09d error: document too short after normalization"}
+{"time": "2026-02-18 13:59:55,914", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 1d621aa6-9e0d-4fa9-b7fa-4e927a1fb09d"}
+{"time": "2026-02-18 14:04:48,260", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 14:04:48,261", "level": "INFO", "message": "Picked job: 5e872614-a3b1-4185-beca-9d95ef64f221"}
+{"time": "2026-02-18 14:04:48,269", "level": "ERROR", "message": "Job 5e872614-a3b1-4185-beca-9d95ef64f221 error: document too short after normalization"}
+{"time": "2026-02-18 14:04:48,272", "level": "WARNING", "message": "Retrying job 5e872614-a3b1-4185-beca-9d95ef64f221 after backoff..."}
+{"time": "2026-02-18 14:04:51,208", "level": "INFO", "message": "Picked job: 5e872614-a3b1-4185-beca-9d95ef64f221"}
+{"time": "2026-02-18 14:04:51,216", "level": "ERROR", "message": "Job 5e872614-a3b1-4185-beca-9d95ef64f221 error: document too short after normalization"}
+{"time": "2026-02-18 14:04:51,217", "level": "WARNING", "message": "Retrying job 5e872614-a3b1-4185-beca-9d95ef64f221 after backoff..."}
+{"time": "2026-02-18 14:04:55,486", "level": "INFO", "message": "Picked job: 5e872614-a3b1-4185-beca-9d95ef64f221"}
+{"time": "2026-02-18 14:04:55,494", "level": "ERROR", "message": "Job 5e872614-a3b1-4185-beca-9d95ef64f221 error: document too short after normalization"}
+{"time": "2026-02-18 14:04:55,496", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 5e872614-a3b1-4185-beca-9d95ef64f221"}
+{"time": "2026-02-18 14:13:29,937", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 14:13:29,938", "level": "INFO", "message": "Picked job: 549a2ee1-25c5-4448-b5a8-05baa16fb21f"}
+{"time": "2026-02-18 14:13:30,072", "level": "ERROR", "message": "Job 549a2ee1-25c5-4448-b5a8-05baa16fb21f error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:13:30,076", "level": "WARNING", "message": "Retrying job 549a2ee1-25c5-4448-b5a8-05baa16fb21f after backoff..."}
+{"time": "2026-02-18 14:13:33,015", "level": "INFO", "message": "Picked job: 549a2ee1-25c5-4448-b5a8-05baa16fb21f"}
+{"time": "2026-02-18 14:13:33,019", "level": "ERROR", "message": "Job 549a2ee1-25c5-4448-b5a8-05baa16fb21f error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:13:33,020", "level": "WARNING", "message": "Retrying job 549a2ee1-25c5-4448-b5a8-05baa16fb21f after backoff..."}
+{"time": "2026-02-18 14:13:37,837", "level": "INFO", "message": "Picked job: 549a2ee1-25c5-4448-b5a8-05baa16fb21f"}
+{"time": "2026-02-18 14:13:37,847", "level": "ERROR", "message": "Job 549a2ee1-25c5-4448-b5a8-05baa16fb21f error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:13:37,849", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 549a2ee1-25c5-4448-b5a8-05baa16fb21f"}
+{"time": "2026-02-18 14:13:39,881", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 14:13:39,881", "level": "INFO", "message": "Picked job: cab2f4ef-fe4c-4a4d-b7fe-a4ce76860574"}
+{"time": "2026-02-18 14:13:39,885", "level": "ERROR", "message": "Job cab2f4ef-fe4c-4a4d-b7fe-a4ce76860574 error: document too short after normalization"}
+{"time": "2026-02-18 14:13:39,899", "level": "WARNING", "message": "Retrying job cab2f4ef-fe4c-4a4d-b7fe-a4ce76860574 after backoff..."}
+{"time": "2026-02-18 14:13:42,565", "level": "INFO", "message": "Picked job: cab2f4ef-fe4c-4a4d-b7fe-a4ce76860574"}
+{"time": "2026-02-18 14:13:42,573", "level": "ERROR", "message": "Job cab2f4ef-fe4c-4a4d-b7fe-a4ce76860574 error: document too short after normalization"}
+{"time": "2026-02-18 14:13:42,576", "level": "WARNING", "message": "Retrying job cab2f4ef-fe4c-4a4d-b7fe-a4ce76860574 after backoff..."}
+{"time": "2026-02-18 14:13:47,421", "level": "INFO", "message": "Picked job: cab2f4ef-fe4c-4a4d-b7fe-a4ce76860574"}
+{"time": "2026-02-18 14:13:47,426", "level": "ERROR", "message": "Job cab2f4ef-fe4c-4a4d-b7fe-a4ce76860574 error: document too short after normalization"}
+{"time": "2026-02-18 14:13:47,428", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: cab2f4ef-fe4c-4a4d-b7fe-a4ce76860574"}
+{"time": "2026-02-18 14:13:47,446", "level": "INFO", "message": "Picked job: f383d273-3137-4bb1-898d-d7edad2fe009"}
+{"time": "2026-02-18 14:13:47,448", "level": "ERROR", "message": "Job f383d273-3137-4bb1-898d-d7edad2fe009 error: document too short after normalization"}
+{"time": "2026-02-18 14:13:47,450", "level": "WARNING", "message": "Retrying job f383d273-3137-4bb1-898d-d7edad2fe009 after backoff..."}
+{"time": "2026-02-18 14:13:50,212", "level": "INFO", "message": "Picked job: f383d273-3137-4bb1-898d-d7edad2fe009"}
+{"time": "2026-02-18 14:13:50,219", "level": "ERROR", "message": "Job f383d273-3137-4bb1-898d-d7edad2fe009 error: document too short after normalization"}
+{"time": "2026-02-18 14:13:50,221", "level": "WARNING", "message": "Retrying job f383d273-3137-4bb1-898d-d7edad2fe009 after backoff..."}
+{"time": "2026-02-18 14:13:54,411", "level": "INFO", "message": "Picked job: f383d273-3137-4bb1-898d-d7edad2fe009"}
+{"time": "2026-02-18 14:13:54,419", "level": "ERROR", "message": "Job f383d273-3137-4bb1-898d-d7edad2fe009 error: document too short after normalization"}
+{"time": "2026-02-18 14:13:54,421", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: f383d273-3137-4bb1-898d-d7edad2fe009"}
+{"time": "2026-02-18 14:13:54,443", "level": "INFO", "message": "Picked job: 627a8870-473f-4946-9d25-be2c628437bd"}
+{"time": "2026-02-18 14:13:54,524", "level": "INFO", "message": "Job COMPLETED successfully: 627a8870-473f-4946-9d25-be2c628437bd"}
+{"time": "2026-02-18 14:13:54,539", "level": "INFO", "message": "Picked job: a45139de-21e6-46ab-8d4b-141d05c56d44"}
+{"time": "2026-02-18 14:13:54,552", "level": "ERROR", "message": "Job a45139de-21e6-46ab-8d4b-141d05c56d44 failed: Invalid JSON/schema: Expecting value: line 1 column 1 (char 0)"}
+{"time": "2026-02-18 14:13:54,554", "level": "WARNING", "message": "Retrying job a45139de-21e6-46ab-8d4b-141d05c56d44 after backoff..."}
+{"time": "2026-02-18 14:13:57,539", "level": "INFO", "message": "Picked job: a45139de-21e6-46ab-8d4b-141d05c56d44"}
+{"time": "2026-02-18 14:13:57,559", "level": "INFO", "message": "Job COMPLETED successfully: a45139de-21e6-46ab-8d4b-141d05c56d44"}
+{"time": "2026-02-18 14:19:02,700", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 14:19:28,762", "level": "INFO", "message": "Picked job: 641fb63d-4fcf-48b2-ad27-bed6115bdaf9"}
+{"time": "2026-02-18 14:19:28,832", "level": "ERROR", "message": "Job 641fb63d-4fcf-48b2-ad27-bed6115bdaf9 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:19:28,836", "level": "WARNING", "message": "Retrying job 641fb63d-4fcf-48b2-ad27-bed6115bdaf9 after backoff..."}
+{"time": "2026-02-18 14:19:31,025", "level": "INFO", "message": "Picked job: 641fb63d-4fcf-48b2-ad27-bed6115bdaf9"}
+{"time": "2026-02-18 14:19:31,038", "level": "ERROR", "message": "Job 641fb63d-4fcf-48b2-ad27-bed6115bdaf9 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:19:31,039", "level": "WARNING", "message": "Retrying job 641fb63d-4fcf-48b2-ad27-bed6115bdaf9 after backoff..."}
+{"time": "2026-02-18 14:19:35,892", "level": "INFO", "message": "Picked job: 641fb63d-4fcf-48b2-ad27-bed6115bdaf9"}
+{"time": "2026-02-18 14:19:35,919", "level": "ERROR", "message": "Job 641fb63d-4fcf-48b2-ad27-bed6115bdaf9 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:19:35,921", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 641fb63d-4fcf-48b2-ad27-bed6115bdaf9"}
+{"time": "2026-02-18 14:19:37,946", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 14:19:37,948", "level": "INFO", "message": "Picked job: 62703b76-0ee2-4e14-9caa-ec781b7e7286"}
+{"time": "2026-02-18 14:19:37,955", "level": "ERROR", "message": "Job 62703b76-0ee2-4e14-9caa-ec781b7e7286 error: document too short after normalization"}
+{"time": "2026-02-18 14:19:37,957", "level": "WARNING", "message": "Retrying job 62703b76-0ee2-4e14-9caa-ec781b7e7286 after backoff..."}
+{"time": "2026-02-18 14:19:40,390", "level": "INFO", "message": "Picked job: 62703b76-0ee2-4e14-9caa-ec781b7e7286"}
+{"time": "2026-02-18 14:19:40,394", "level": "ERROR", "message": "Job 62703b76-0ee2-4e14-9caa-ec781b7e7286 error: document too short after normalization"}
+{"time": "2026-02-18 14:19:40,499", "level": "WARNING", "message": "Retrying job 62703b76-0ee2-4e14-9caa-ec781b7e7286 after backoff..."}
+{"time": "2026-02-18 14:19:44,708", "level": "INFO", "message": "Picked job: 62703b76-0ee2-4e14-9caa-ec781b7e7286"}
+{"time": "2026-02-18 14:19:44,720", "level": "ERROR", "message": "Job 62703b76-0ee2-4e14-9caa-ec781b7e7286 error: document too short after normalization"}
+{"time": "2026-02-18 14:19:44,726", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 62703b76-0ee2-4e14-9caa-ec781b7e7286"}
+{"time": "2026-02-18 14:19:44,751", "level": "INFO", "message": "Picked job: 337babb8-7243-41f0-bd79-5bd9b5352a14"}
+{"time": "2026-02-18 14:19:44,830", "level": "ERROR", "message": "Job 337babb8-7243-41f0-bd79-5bd9b5352a14 error: document too short after normalization"}
+{"time": "2026-02-18 14:19:44,835", "level": "WARNING", "message": "Retrying job 337babb8-7243-41f0-bd79-5bd9b5352a14 after backoff..."}
+{"time": "2026-02-18 14:19:47,690", "level": "INFO", "message": "Picked job: 337babb8-7243-41f0-bd79-5bd9b5352a14"}
+{"time": "2026-02-18 14:19:47,790", "level": "ERROR", "message": "Job 337babb8-7243-41f0-bd79-5bd9b5352a14 error: document too short after normalization"}
+{"time": "2026-02-18 14:19:47,792", "level": "WARNING", "message": "Retrying job 337babb8-7243-41f0-bd79-5bd9b5352a14 after backoff..."}
+{"time": "2026-02-18 14:19:52,707", "level": "INFO", "message": "Picked job: 337babb8-7243-41f0-bd79-5bd9b5352a14"}
+{"time": "2026-02-18 14:19:52,718", "level": "ERROR", "message": "Job 337babb8-7243-41f0-bd79-5bd9b5352a14 error: document too short after normalization"}
+{"time": "2026-02-18 14:19:52,824", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 337babb8-7243-41f0-bd79-5bd9b5352a14"}
+{"time": "2026-02-18 14:19:52,849", "level": "INFO", "message": "Picked job: 4bcfeb17-2ce9-4ed2-a70b-92c68cdf1d6c"}
+{"time": "2026-02-18 14:20:10,769", "level": "INFO", "message": "Job COMPLETED successfully: 4bcfeb17-2ce9-4ed2-a70b-92c68cdf1d6c"}
+{"time": "2026-02-18 14:20:10,794", "level": "INFO", "message": "Picked job: 6e446dfb-219f-449d-8f84-4518f00faa7c"}
+{"time": "2026-02-18 14:20:57,047", "level": "INFO", "message": "Job COMPLETED successfully: 6e446dfb-219f-449d-8f84-4518f00faa7c"}
+{"time": "2026-02-18 14:26:07,887", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 14:27:03,986", "level": "INFO", "message": "Picked job: 57336403-2332-4c7e-a588-e7c254cbbc0d"}
+{"time": "2026-02-18 14:27:04,026", "level": "ERROR", "message": "Job 57336403-2332-4c7e-a588-e7c254cbbc0d error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:27:04,034", "level": "WARNING", "message": "Retrying job 57336403-2332-4c7e-a588-e7c254cbbc0d after backoff..."}
+{"time": "2026-02-18 14:27:06,199", "level": "INFO", "message": "Picked job: 57336403-2332-4c7e-a588-e7c254cbbc0d"}
+{"time": "2026-02-18 14:27:06,206", "level": "ERROR", "message": "Job 57336403-2332-4c7e-a588-e7c254cbbc0d error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:27:06,208", "level": "WARNING", "message": "Retrying job 57336403-2332-4c7e-a588-e7c254cbbc0d after backoff..."}
+{"time": "2026-02-18 14:27:10,872", "level": "INFO", "message": "Picked job: 57336403-2332-4c7e-a588-e7c254cbbc0d"}
+{"time": "2026-02-18 14:27:10,940", "level": "ERROR", "message": "Job 57336403-2332-4c7e-a588-e7c254cbbc0d error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:27:10,943", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 57336403-2332-4c7e-a588-e7c254cbbc0d"}
+{"time": "2026-02-18 14:27:10,967", "level": "INFO", "message": "Picked job: 596af225-a4c2-41f9-bef1-9526e4f16875"}
+{"time": "2026-02-18 14:27:10,971", "level": "ERROR", "message": "Job 596af225-a4c2-41f9-bef1-9526e4f16875 error: document too short after normalization"}
+{"time": "2026-02-18 14:27:11,019", "level": "WARNING", "message": "Retrying job 596af225-a4c2-41f9-bef1-9526e4f16875 after backoff..."}
+{"time": "2026-02-18 14:27:13,130", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 14:27:13,131", "level": "INFO", "message": "Picked job: e079eeba-41f1-42a9-95bd-3f8e42a7de51"}
+{"time": "2026-02-18 14:27:13,139", "level": "ERROR", "message": "Job e079eeba-41f1-42a9-95bd-3f8e42a7de51 error: document too short after normalization"}
+{"time": "2026-02-18 14:27:13,159", "level": "WARNING", "message": "Retrying job e079eeba-41f1-42a9-95bd-3f8e42a7de51 after backoff..."}
+{"time": "2026-02-18 14:27:15,634", "level": "INFO", "message": "Picked job: e079eeba-41f1-42a9-95bd-3f8e42a7de51"}
+{"time": "2026-02-18 14:27:15,639", "level": "ERROR", "message": "Job e079eeba-41f1-42a9-95bd-3f8e42a7de51 error: document too short after normalization"}
+{"time": "2026-02-18 14:27:15,742", "level": "WARNING", "message": "Retrying job e079eeba-41f1-42a9-95bd-3f8e42a7de51 after backoff..."}
+{"time": "2026-02-18 14:27:20,110", "level": "INFO", "message": "Picked job: e079eeba-41f1-42a9-95bd-3f8e42a7de51"}
+{"time": "2026-02-18 14:27:20,199", "level": "ERROR", "message": "Job e079eeba-41f1-42a9-95bd-3f8e42a7de51 error: document too short after normalization"}
+{"time": "2026-02-18 14:27:20,302", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: e079eeba-41f1-42a9-95bd-3f8e42a7de51"}
+{"time": "2026-02-18 14:27:20,334", "level": "INFO", "message": "Picked job: 596af225-a4c2-41f9-bef1-9526e4f16875"}
+{"time": "2026-02-18 14:27:20,339", "level": "ERROR", "message": "Job 596af225-a4c2-41f9-bef1-9526e4f16875 error: document too short after normalization"}
+{"time": "2026-02-18 14:27:20,441", "level": "WARNING", "message": "Retrying job 596af225-a4c2-41f9-bef1-9526e4f16875 after backoff..."}
+{"time": "2026-02-18 14:27:25,360", "level": "INFO", "message": "Picked job: 596af225-a4c2-41f9-bef1-9526e4f16875"}
+{"time": "2026-02-18 14:27:25,367", "level": "ERROR", "message": "Job 596af225-a4c2-41f9-bef1-9526e4f16875 error: document too short after normalization"}
+{"time": "2026-02-18 14:27:25,374", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 596af225-a4c2-41f9-bef1-9526e4f16875"}
+{"time": "2026-02-18 14:27:25,400", "level": "INFO", "message": "Picked job: 74ad2bb8-669c-4438-b3e5-7de7226c55c9"}
+{"time": "2026-02-18 14:27:27,071", "level": "ERROR", "message": "Job 74ad2bb8-669c-4438-b3e5-7de7226c55c9 error: 503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"}
+{"time": "2026-02-18 14:27:27,076", "level": "WARNING", "message": "Retrying job 74ad2bb8-669c-4438-b3e5-7de7226c55c9 after backoff..."}
+{"time": "2026-02-18 14:27:30,039", "level": "INFO", "message": "Picked job: 74ad2bb8-669c-4438-b3e5-7de7226c55c9"}
+{"time": "2026-02-18 14:27:56,489", "level": "INFO", "message": "Job COMPLETED successfully: 74ad2bb8-669c-4438-b3e5-7de7226c55c9"}
+{"time": "2026-02-18 14:31:05,987", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 14:31:10,027", "level": "INFO", "message": "Picked job: 0498f65e-b28e-4b4e-ba2d-8f7d793eb1c6"}
+{"time": "2026-02-18 14:31:10,078", "level": "ERROR", "message": "Job 0498f65e-b28e-4b4e-ba2d-8f7d793eb1c6 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:31:10,082", "level": "WARNING", "message": "Retrying job 0498f65e-b28e-4b4e-ba2d-8f7d793eb1c6 after backoff..."}
+{"time": "2026-02-18 14:31:12,743", "level": "INFO", "message": "Picked job: 0498f65e-b28e-4b4e-ba2d-8f7d793eb1c6"}
+{"time": "2026-02-18 14:31:12,761", "level": "ERROR", "message": "Job 0498f65e-b28e-4b4e-ba2d-8f7d793eb1c6 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:31:12,763", "level": "WARNING", "message": "Retrying job 0498f65e-b28e-4b4e-ba2d-8f7d793eb1c6 after backoff..."}
+{"time": "2026-02-18 14:31:16,803", "level": "INFO", "message": "Picked job: 0498f65e-b28e-4b4e-ba2d-8f7d793eb1c6"}
+{"time": "2026-02-18 14:31:16,822", "level": "ERROR", "message": "Job 0498f65e-b28e-4b4e-ba2d-8f7d793eb1c6 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:31:16,824", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 0498f65e-b28e-4b4e-ba2d-8f7d793eb1c6"}
+{"time": "2026-02-18 14:31:18,852", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 14:31:18,853", "level": "INFO", "message": "Picked job: 552c2edd-778d-4b3e-a1d6-0bab7b159ebe"}
+{"time": "2026-02-18 14:31:18,857", "level": "ERROR", "message": "Job 552c2edd-778d-4b3e-a1d6-0bab7b159ebe error: document too short after normalization"}
+{"time": "2026-02-18 14:31:18,859", "level": "WARNING", "message": "Retrying job 552c2edd-778d-4b3e-a1d6-0bab7b159ebe after backoff..."}
+{"time": "2026-02-18 14:31:20,934", "level": "INFO", "message": "Picked job: 552c2edd-778d-4b3e-a1d6-0bab7b159ebe"}
+{"time": "2026-02-18 14:31:20,938", "level": "ERROR", "message": "Job 552c2edd-778d-4b3e-a1d6-0bab7b159ebe error: document too short after normalization"}
+{"time": "2026-02-18 14:31:20,940", "level": "WARNING", "message": "Retrying job 552c2edd-778d-4b3e-a1d6-0bab7b159ebe after backoff..."}
+{"time": "2026-02-18 14:31:25,018", "level": "INFO", "message": "Picked job: 552c2edd-778d-4b3e-a1d6-0bab7b159ebe"}
+{"time": "2026-02-18 14:31:25,024", "level": "ERROR", "message": "Job 552c2edd-778d-4b3e-a1d6-0bab7b159ebe error: document too short after normalization"}
+{"time": "2026-02-18 14:31:25,027", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 552c2edd-778d-4b3e-a1d6-0bab7b159ebe"}
+{"time": "2026-02-18 14:31:25,054", "level": "INFO", "message": "Picked job: fa21987a-a9d5-4387-8c8c-3d30a9e6ad65"}
+{"time": "2026-02-18 14:31:25,059", "level": "ERROR", "message": "Job fa21987a-a9d5-4387-8c8c-3d30a9e6ad65 error: document too short after normalization"}
+{"time": "2026-02-18 14:31:25,061", "level": "WARNING", "message": "Retrying job fa21987a-a9d5-4387-8c8c-3d30a9e6ad65 after backoff..."}
+{"time": "2026-02-18 14:31:28,025", "level": "INFO", "message": "Picked job: fa21987a-a9d5-4387-8c8c-3d30a9e6ad65"}
+{"time": "2026-02-18 14:31:28,039", "level": "ERROR", "message": "Job fa21987a-a9d5-4387-8c8c-3d30a9e6ad65 error: document too short after normalization"}
+{"time": "2026-02-18 14:31:28,042", "level": "WARNING", "message": "Retrying job fa21987a-a9d5-4387-8c8c-3d30a9e6ad65 after backoff..."}
+{"time": "2026-02-18 14:31:32,529", "level": "INFO", "message": "Picked job: fa21987a-a9d5-4387-8c8c-3d30a9e6ad65"}
+{"time": "2026-02-18 14:31:32,534", "level": "ERROR", "message": "Job fa21987a-a9d5-4387-8c8c-3d30a9e6ad65 error: document too short after normalization"}
+{"time": "2026-02-18 14:31:32,537", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: fa21987a-a9d5-4387-8c8c-3d30a9e6ad65"}
+{"time": "2026-02-18 14:31:32,563", "level": "INFO", "message": "Picked job: e21c32df-2ed4-4a08-96ff-8d866e886678"}
+{"time": "2026-02-18 14:31:32,584", "level": "INFO", "message": "Job COMPLETED successfully: e21c32df-2ed4-4a08-96ff-8d866e886678"}
+{"time": "2026-02-18 14:38:27,407", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 14:38:27,426", "level": "INFO", "message": "Picked job: 4aba5469-1848-4f0c-aa83-c6945b418243"}
+{"time": "2026-02-18 14:38:27,656", "level": "ERROR", "message": "Job 4aba5469-1848-4f0c-aa83-c6945b418243 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:38:27,662", "level": "WARNING", "message": "Retrying job 4aba5469-1848-4f0c-aa83-c6945b418243 after backoff..."}
+{"time": "2026-02-18 14:38:30,511", "level": "INFO", "message": "Picked job: 4aba5469-1848-4f0c-aa83-c6945b418243"}
+{"time": "2026-02-18 14:38:30,526", "level": "ERROR", "message": "Job 4aba5469-1848-4f0c-aa83-c6945b418243 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:38:30,528", "level": "WARNING", "message": "Retrying job 4aba5469-1848-4f0c-aa83-c6945b418243 after backoff..."}
+{"time": "2026-02-18 14:38:34,887", "level": "INFO", "message": "Picked job: 4aba5469-1848-4f0c-aa83-c6945b418243"}
+{"time": "2026-02-18 14:38:34,907", "level": "ERROR", "message": "Job 4aba5469-1848-4f0c-aa83-c6945b418243 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:38:34,909", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 4aba5469-1848-4f0c-aa83-c6945b418243"}
+{"time": "2026-02-18 14:38:56,335", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 14:39:00,365", "level": "INFO", "message": "Picked job: d2de1964-5436-4984-aece-e8e3479a5778"}
+{"time": "2026-02-18 14:39:00,410", "level": "ERROR", "message": "Job d2de1964-5436-4984-aece-e8e3479a5778 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:39:00,412", "level": "WARNING", "message": "Retrying job d2de1964-5436-4984-aece-e8e3479a5778 after backoff..."}
+{"time": "2026-02-18 14:39:02,583", "level": "INFO", "message": "Picked job: d2de1964-5436-4984-aece-e8e3479a5778"}
+{"time": "2026-02-18 14:39:02,593", "level": "ERROR", "message": "Job d2de1964-5436-4984-aece-e8e3479a5778 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:39:02,595", "level": "WARNING", "message": "Retrying job d2de1964-5436-4984-aece-e8e3479a5778 after backoff..."}
+{"time": "2026-02-18 14:39:07,483", "level": "INFO", "message": "Picked job: d2de1964-5436-4984-aece-e8e3479a5778"}
+{"time": "2026-02-18 14:39:07,503", "level": "ERROR", "message": "Job d2de1964-5436-4984-aece-e8e3479a5778 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:39:07,505", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: d2de1964-5436-4984-aece-e8e3479a5778"}
+{"time": "2026-02-18 14:39:09,524", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 14:39:09,524", "level": "INFO", "message": "Picked job: 18a59d80-afb8-4b4c-8e83-babd0d06c2bb"}
+{"time": "2026-02-18 14:39:09,532", "level": "ERROR", "message": "Job 18a59d80-afb8-4b4c-8e83-babd0d06c2bb error: document too short after normalization"}
+{"time": "2026-02-18 14:39:09,550", "level": "WARNING", "message": "Retrying job 18a59d80-afb8-4b4c-8e83-babd0d06c2bb after backoff..."}
+{"time": "2026-02-18 14:39:12,430", "level": "INFO", "message": "Picked job: 18a59d80-afb8-4b4c-8e83-babd0d06c2bb"}
+{"time": "2026-02-18 14:39:12,436", "level": "ERROR", "message": "Job 18a59d80-afb8-4b4c-8e83-babd0d06c2bb error: document too short after normalization"}
+{"time": "2026-02-18 14:39:12,442", "level": "WARNING", "message": "Retrying job 18a59d80-afb8-4b4c-8e83-babd0d06c2bb after backoff..."}
+{"time": "2026-02-18 14:39:16,726", "level": "INFO", "message": "Picked job: 18a59d80-afb8-4b4c-8e83-babd0d06c2bb"}
+{"time": "2026-02-18 14:39:16,730", "level": "ERROR", "message": "Job 18a59d80-afb8-4b4c-8e83-babd0d06c2bb error: document too short after normalization"}
+{"time": "2026-02-18 14:39:16,732", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 18a59d80-afb8-4b4c-8e83-babd0d06c2bb"}
+{"time": "2026-02-18 14:39:16,750", "level": "INFO", "message": "Picked job: 0fceab0c-8a32-47b9-b0a6-6f0fab012270"}
+{"time": "2026-02-18 14:39:16,753", "level": "ERROR", "message": "Job 0fceab0c-8a32-47b9-b0a6-6f0fab012270 error: document too short after normalization"}
+{"time": "2026-02-18 14:39:16,755", "level": "WARNING", "message": "Retrying job 0fceab0c-8a32-47b9-b0a6-6f0fab012270 after backoff..."}
+{"time": "2026-02-18 14:39:19,001", "level": "INFO", "message": "Picked job: 0fceab0c-8a32-47b9-b0a6-6f0fab012270"}
+{"time": "2026-02-18 14:39:19,008", "level": "ERROR", "message": "Job 0fceab0c-8a32-47b9-b0a6-6f0fab012270 error: document too short after normalization"}
+{"time": "2026-02-18 14:39:19,011", "level": "WARNING", "message": "Retrying job 0fceab0c-8a32-47b9-b0a6-6f0fab012270 after backoff..."}
+{"time": "2026-02-18 14:39:23,367", "level": "INFO", "message": "Picked job: 0fceab0c-8a32-47b9-b0a6-6f0fab012270"}
+{"time": "2026-02-18 14:39:23,372", "level": "ERROR", "message": "Job 0fceab0c-8a32-47b9-b0a6-6f0fab012270 error: document too short after normalization"}
+{"time": "2026-02-18 14:39:23,373", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 0fceab0c-8a32-47b9-b0a6-6f0fab012270"}
+{"time": "2026-02-18 14:39:23,401", "level": "INFO", "message": "Picked job: f2307856-245d-4aa7-9db6-490ab839a7e2"}
+{"time": "2026-02-18 14:39:23,479", "level": "INFO", "message": "Job COMPLETED successfully: f2307856-245d-4aa7-9db6-490ab839a7e2"}
+{"time": "2026-02-18 14:40:50,012", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 14:40:58,045", "level": "INFO", "message": "Picked job: 044736ce-be12-4040-bc36-ed70b03d3749"}
+{"time": "2026-02-18 14:40:58,077", "level": "ERROR", "message": "Job 044736ce-be12-4040-bc36-ed70b03d3749 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:40:58,082", "level": "WARNING", "message": "Retrying job 044736ce-be12-4040-bc36-ed70b03d3749 after backoff..."}
+{"time": "2026-02-18 14:41:00,097", "level": "INFO", "message": "Picked job: 044736ce-be12-4040-bc36-ed70b03d3749"}
+{"time": "2026-02-18 14:41:00,104", "level": "ERROR", "message": "Job 044736ce-be12-4040-bc36-ed70b03d3749 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:41:00,106", "level": "WARNING", "message": "Retrying job 044736ce-be12-4040-bc36-ed70b03d3749 after backoff..."}
+{"time": "2026-02-18 14:41:04,513", "level": "INFO", "message": "Picked job: 044736ce-be12-4040-bc36-ed70b03d3749"}
+{"time": "2026-02-18 14:41:04,523", "level": "ERROR", "message": "Job 044736ce-be12-4040-bc36-ed70b03d3749 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:41:04,525", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 044736ce-be12-4040-bc36-ed70b03d3749"}
+{"time": "2026-02-18 14:41:06,551", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 14:41:06,552", "level": "INFO", "message": "Picked job: 56136e33-2c53-456f-a1d5-abaa6c2dbffb"}
+{"time": "2026-02-18 14:41:06,560", "level": "ERROR", "message": "Job 56136e33-2c53-456f-a1d5-abaa6c2dbffb error: document too short after normalization"}
+{"time": "2026-02-18 14:41:06,562", "level": "WARNING", "message": "Retrying job 56136e33-2c53-456f-a1d5-abaa6c2dbffb after backoff..."}
+{"time": "2026-02-18 14:41:09,235", "level": "INFO", "message": "Picked job: 56136e33-2c53-456f-a1d5-abaa6c2dbffb"}
+{"time": "2026-02-18 14:41:09,239", "level": "ERROR", "message": "Job 56136e33-2c53-456f-a1d5-abaa6c2dbffb error: document too short after normalization"}
+{"time": "2026-02-18 14:41:09,241", "level": "WARNING", "message": "Retrying job 56136e33-2c53-456f-a1d5-abaa6c2dbffb after backoff..."}
+{"time": "2026-02-18 14:41:13,390", "level": "INFO", "message": "Picked job: 56136e33-2c53-456f-a1d5-abaa6c2dbffb"}
+{"time": "2026-02-18 14:41:13,397", "level": "ERROR", "message": "Job 56136e33-2c53-456f-a1d5-abaa6c2dbffb error: document too short after normalization"}
+{"time": "2026-02-18 14:41:13,399", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 56136e33-2c53-456f-a1d5-abaa6c2dbffb"}
+{"time": "2026-02-18 14:41:13,421", "level": "INFO", "message": "Picked job: afc8bbb7-bd5e-497c-b1ac-d82c5ca2ea05"}
+{"time": "2026-02-18 14:41:13,426", "level": "ERROR", "message": "Job afc8bbb7-bd5e-497c-b1ac-d82c5ca2ea05 error: document too short after normalization"}
+{"time": "2026-02-18 14:41:13,431", "level": "WARNING", "message": "Retrying job afc8bbb7-bd5e-497c-b1ac-d82c5ca2ea05 after backoff..."}
+{"time": "2026-02-18 14:41:15,447", "level": "INFO", "message": "Picked job: afc8bbb7-bd5e-497c-b1ac-d82c5ca2ea05"}
+{"time": "2026-02-18 14:41:15,452", "level": "ERROR", "message": "Job afc8bbb7-bd5e-497c-b1ac-d82c5ca2ea05 error: document too short after normalization"}
+{"time": "2026-02-18 14:41:15,454", "level": "WARNING", "message": "Retrying job afc8bbb7-bd5e-497c-b1ac-d82c5ca2ea05 after backoff..."}
+{"time": "2026-02-18 14:41:20,073", "level": "INFO", "message": "Picked job: afc8bbb7-bd5e-497c-b1ac-d82c5ca2ea05"}
+{"time": "2026-02-18 14:41:20,075", "level": "ERROR", "message": "Job afc8bbb7-bd5e-497c-b1ac-d82c5ca2ea05 error: document too short after normalization"}
+{"time": "2026-02-18 14:41:20,077", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: afc8bbb7-bd5e-497c-b1ac-d82c5ca2ea05"}
+{"time": "2026-02-18 14:41:20,102", "level": "INFO", "message": "Picked job: 8f2571c0-cdd6-4d95-80c3-229022474236"}
+{"time": "2026-02-18 14:41:20,122", "level": "INFO", "message": "Job COMPLETED successfully: 8f2571c0-cdd6-4d95-80c3-229022474236"}
+{"time": "2026-02-18 14:41:20,140", "level": "INFO", "message": "Picked job: d42bae0f-eaa1-4539-aedd-7ead4d359a37"}
+{"time": "2026-02-18 14:41:20,158", "level": "INFO", "message": "Job COMPLETED successfully: d42bae0f-eaa1-4539-aedd-7ead4d359a37"}
+{"time": "2026-02-18 14:45:33,067", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 14:45:39,092", "level": "INFO", "message": "Picked job: c89c524e-598e-4ccd-bacd-5f6052d73e0d"}
+{"time": "2026-02-18 14:45:39,121", "level": "ERROR", "message": "Job c89c524e-598e-4ccd-bacd-5f6052d73e0d error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:45:39,140", "level": "WARNING", "message": "Retrying job c89c524e-598e-4ccd-bacd-5f6052d73e0d after backoff..."}
+{"time": "2026-02-18 14:45:41,586", "level": "INFO", "message": "Picked job: c89c524e-598e-4ccd-bacd-5f6052d73e0d"}
+{"time": "2026-02-18 14:45:41,597", "level": "ERROR", "message": "Job c89c524e-598e-4ccd-bacd-5f6052d73e0d error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:45:41,599", "level": "WARNING", "message": "Retrying job c89c524e-598e-4ccd-bacd-5f6052d73e0d after backoff..."}
+{"time": "2026-02-18 14:45:45,794", "level": "INFO", "message": "Picked job: c89c524e-598e-4ccd-bacd-5f6052d73e0d"}
+{"time": "2026-02-18 14:45:45,811", "level": "ERROR", "message": "Job c89c524e-598e-4ccd-bacd-5f6052d73e0d error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:45:45,813", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: c89c524e-598e-4ccd-bacd-5f6052d73e0d"}
+{"time": "2026-02-18 14:45:47,844", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 14:45:47,845", "level": "INFO", "message": "Picked job: de4d98da-5ec4-4525-a60a-c2006ffd4bd5"}
+{"time": "2026-02-18 14:45:47,849", "level": "ERROR", "message": "Job de4d98da-5ec4-4525-a60a-c2006ffd4bd5 error: document too short after normalization"}
+{"time": "2026-02-18 14:45:47,857", "level": "WARNING", "message": "Retrying job de4d98da-5ec4-4525-a60a-c2006ffd4bd5 after backoff..."}
+{"time": "2026-02-18 14:45:50,408", "level": "INFO", "message": "Picked job: de4d98da-5ec4-4525-a60a-c2006ffd4bd5"}
+{"time": "2026-02-18 14:45:50,417", "level": "ERROR", "message": "Job de4d98da-5ec4-4525-a60a-c2006ffd4bd5 error: document too short after normalization"}
+{"time": "2026-02-18 14:45:50,431", "level": "WARNING", "message": "Retrying job de4d98da-5ec4-4525-a60a-c2006ffd4bd5 after backoff..."}
+{"time": "2026-02-18 14:45:54,937", "level": "INFO", "message": "Picked job: de4d98da-5ec4-4525-a60a-c2006ffd4bd5"}
+{"time": "2026-02-18 14:45:54,947", "level": "ERROR", "message": "Job de4d98da-5ec4-4525-a60a-c2006ffd4bd5 error: document too short after normalization"}
+{"time": "2026-02-18 14:45:54,949", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: de4d98da-5ec4-4525-a60a-c2006ffd4bd5"}
+{"time": "2026-02-18 14:45:54,968", "level": "INFO", "message": "Picked job: a57716c6-f09e-470f-bc80-5a88d0243d4f"}
+{"time": "2026-02-18 14:45:54,970", "level": "ERROR", "message": "Job a57716c6-f09e-470f-bc80-5a88d0243d4f error: document too short after normalization"}
+{"time": "2026-02-18 14:45:54,972", "level": "WARNING", "message": "Retrying job a57716c6-f09e-470f-bc80-5a88d0243d4f after backoff..."}
+{"time": "2026-02-18 14:45:57,008", "level": "INFO", "message": "Picked job: a57716c6-f09e-470f-bc80-5a88d0243d4f"}
+{"time": "2026-02-18 14:45:57,014", "level": "ERROR", "message": "Job a57716c6-f09e-470f-bc80-5a88d0243d4f error: document too short after normalization"}
+{"time": "2026-02-18 14:45:57,080", "level": "WARNING", "message": "Retrying job a57716c6-f09e-470f-bc80-5a88d0243d4f after backoff..."}
+{"time": "2026-02-18 14:46:01,173", "level": "INFO", "message": "Picked job: a57716c6-f09e-470f-bc80-5a88d0243d4f"}
+{"time": "2026-02-18 14:46:01,181", "level": "ERROR", "message": "Job a57716c6-f09e-470f-bc80-5a88d0243d4f error: document too short after normalization"}
+{"time": "2026-02-18 14:46:01,184", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: a57716c6-f09e-470f-bc80-5a88d0243d4f"}
+{"time": "2026-02-18 14:46:01,214", "level": "INFO", "message": "Picked job: 756ae5e0-87f9-4220-86cd-e687d9c3bbf6"}
+{"time": "2026-02-18 14:46:26,555", "level": "INFO", "message": "Job COMPLETED successfully: 756ae5e0-87f9-4220-86cd-e687d9c3bbf6"}
+{"time": "2026-02-18 14:46:26,576", "level": "INFO", "message": "Picked job: 5805bda0-8fab-45ff-b22e-36ecee49798d"}
+{"time": "2026-02-18 14:46:47,391", "level": "INFO", "message": "Job COMPLETED successfully: 5805bda0-8fab-45ff-b22e-36ecee49798d"}
+{"time": "2026-02-18 14:48:51,581", "level": "INFO", "message": "Picked job: 5dbbcab6-3f8a-4b4d-b6ae-8eaef5a8b4fc"}
+{"time": "2026-02-18 14:48:51,788", "level": "ERROR", "message": "Job 5dbbcab6-3f8a-4b4d-b6ae-8eaef5a8b4fc error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:48:51,793", "level": "WARNING", "message": "Retrying job 5dbbcab6-3f8a-4b4d-b6ae-8eaef5a8b4fc after backoff..."}
+{"time": "2026-02-18 14:48:54,018", "level": "INFO", "message": "Picked job: 5dbbcab6-3f8a-4b4d-b6ae-8eaef5a8b4fc"}
+{"time": "2026-02-18 14:48:54,040", "level": "ERROR", "message": "Job 5dbbcab6-3f8a-4b4d-b6ae-8eaef5a8b4fc error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:48:54,042", "level": "WARNING", "message": "Retrying job 5dbbcab6-3f8a-4b4d-b6ae-8eaef5a8b4fc after backoff..."}
+{"time": "2026-02-18 14:48:58,462", "level": "INFO", "message": "Picked job: 5dbbcab6-3f8a-4b4d-b6ae-8eaef5a8b4fc"}
+{"time": "2026-02-18 14:48:58,484", "level": "ERROR", "message": "Job 5dbbcab6-3f8a-4b4d-b6ae-8eaef5a8b4fc error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:48:58,486", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 5dbbcab6-3f8a-4b4d-b6ae-8eaef5a8b4fc"}
+{"time": "2026-02-18 14:49:00,516", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 14:49:00,517", "level": "INFO", "message": "Picked job: e6a9a934-dd65-48f1-8b30-09343d0b93e5"}
+{"time": "2026-02-18 14:49:00,524", "level": "ERROR", "message": "Job e6a9a934-dd65-48f1-8b30-09343d0b93e5 error: document too short after normalization"}
+{"time": "2026-02-18 14:49:00,526", "level": "WARNING", "message": "Retrying job e6a9a934-dd65-48f1-8b30-09343d0b93e5 after backoff..."}
+{"time": "2026-02-18 14:49:02,610", "level": "INFO", "message": "Picked job: e6a9a934-dd65-48f1-8b30-09343d0b93e5"}
+{"time": "2026-02-18 14:49:02,618", "level": "ERROR", "message": "Job e6a9a934-dd65-48f1-8b30-09343d0b93e5 error: document too short after normalization"}
+{"time": "2026-02-18 14:49:02,619", "level": "WARNING", "message": "Retrying job e6a9a934-dd65-48f1-8b30-09343d0b93e5 after backoff..."}
+{"time": "2026-02-18 14:49:07,272", "level": "INFO", "message": "Picked job: e6a9a934-dd65-48f1-8b30-09343d0b93e5"}
+{"time": "2026-02-18 14:49:07,276", "level": "ERROR", "message": "Job e6a9a934-dd65-48f1-8b30-09343d0b93e5 error: document too short after normalization"}
+{"time": "2026-02-18 14:49:07,278", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: e6a9a934-dd65-48f1-8b30-09343d0b93e5"}
+{"time": "2026-02-18 14:49:07,306", "level": "INFO", "message": "Picked job: cc103db5-6327-426b-b860-c1647287e16b"}
+{"time": "2026-02-18 14:49:07,310", "level": "ERROR", "message": "Job cc103db5-6327-426b-b860-c1647287e16b error: document too short after normalization"}
+{"time": "2026-02-18 14:49:07,312", "level": "WARNING", "message": "Retrying job cc103db5-6327-426b-b860-c1647287e16b after backoff..."}
+{"time": "2026-02-18 14:49:09,769", "level": "INFO", "message": "Picked job: cc103db5-6327-426b-b860-c1647287e16b"}
+{"time": "2026-02-18 14:49:09,774", "level": "ERROR", "message": "Job cc103db5-6327-426b-b860-c1647287e16b error: document too short after normalization"}
+{"time": "2026-02-18 14:49:09,776", "level": "WARNING", "message": "Retrying job cc103db5-6327-426b-b860-c1647287e16b after backoff..."}
+{"time": "2026-02-18 14:49:14,737", "level": "INFO", "message": "Picked job: cc103db5-6327-426b-b860-c1647287e16b"}
+{"time": "2026-02-18 14:49:14,744", "level": "ERROR", "message": "Job cc103db5-6327-426b-b860-c1647287e16b error: document too short after normalization"}
+{"time": "2026-02-18 14:49:14,749", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: cc103db5-6327-426b-b860-c1647287e16b"}
+{"time": "2026-02-18 14:49:14,778", "level": "INFO", "message": "Picked job: 019c9e38-bcf8-4b84-ba14-e09c3ebfb337"}
+{"time": "2026-02-18 14:50:26,937", "level": "INFO", "message": "Job COMPLETED successfully: 019c9e38-bcf8-4b84-ba14-e09c3ebfb337"}
+{"time": "2026-02-18 14:50:26,947", "level": "INFO", "message": "Picked job: 0aa5b86d-f72f-473e-86ed-a5d7a52aa6a2"}
+{"time": "2026-02-18 14:51:01,652", "level": "INFO", "message": "Job COMPLETED successfully: 0aa5b86d-f72f-473e-86ed-a5d7a52aa6a2"}
+{"time": "2026-02-18 14:52:21,631", "level": "INFO", "message": "Worker started and polling for jobs..."}
+{"time": "2026-02-18 14:52:27,675", "level": "INFO", "message": "Picked job: 0547c954-5a8b-4e84-b7d2-d960f4bb74c0"}
+{"time": "2026-02-18 14:52:27,696", "level": "ERROR", "message": "Job 0547c954-5a8b-4e84-b7d2-d960f4bb74c0 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:52:27,698", "level": "WARNING", "message": "Retrying job 0547c954-5a8b-4e84-b7d2-d960f4bb74c0 after backoff..."}
+{"time": "2026-02-18 14:52:30,089", "level": "INFO", "message": "Picked job: 0547c954-5a8b-4e84-b7d2-d960f4bb74c0"}
+{"time": "2026-02-18 14:52:30,096", "level": "ERROR", "message": "Job 0547c954-5a8b-4e84-b7d2-d960f4bb74c0 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:52:30,097", "level": "WARNING", "message": "Retrying job 0547c954-5a8b-4e84-b7d2-d960f4bb74c0 after backoff..."}
+{"time": "2026-02-18 14:52:34,101", "level": "INFO", "message": "Picked job: 0547c954-5a8b-4e84-b7d2-d960f4bb74c0"}
+{"time": "2026-02-18 14:52:34,123", "level": "ERROR", "message": "Job 0547c954-5a8b-4e84-b7d2-d960f4bb74c0 error: HTTPConnectionPool(host='this-domain-does-not-exist-12345.com', port=80): Max retries exceeded with url: /test (Caused by NameResolutionError(\"HTTPConnection(host='this-domain-does-not-exist-12345.com', port=80): Failed to resolve 'this-domain-does-not-exist-12345.com' ([Errno 11001] getaddrinfo failed)\"))"}
+{"time": "2026-02-18 14:52:34,125", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 0547c954-5a8b-4e84-b7d2-d960f4bb74c0"}
+{"time": "2026-02-18 14:52:36,155", "level": "WARNING", "message": "Reclaimed 1 stuck jobs"}
+{"time": "2026-02-18 14:52:36,156", "level": "INFO", "message": "Picked job: 46502d4d-138e-4410-8e17-b803c3601169"}
+{"time": "2026-02-18 14:52:36,159", "level": "ERROR", "message": "Job 46502d4d-138e-4410-8e17-b803c3601169 error: document too short after normalization"}
+{"time": "2026-02-18 14:52:36,162", "level": "WARNING", "message": "Retrying job 46502d4d-138e-4410-8e17-b803c3601169 after backoff..."}
+{"time": "2026-02-18 14:52:38,209", "level": "INFO", "message": "Picked job: 46502d4d-138e-4410-8e17-b803c3601169"}
+{"time": "2026-02-18 14:52:38,219", "level": "ERROR", "message": "Job 46502d4d-138e-4410-8e17-b803c3601169 error: document too short after normalization"}
+{"time": "2026-02-18 14:52:38,240", "level": "WARNING", "message": "Retrying job 46502d4d-138e-4410-8e17-b803c3601169 after backoff..."}
+{"time": "2026-02-18 14:52:42,377", "level": "INFO", "message": "Picked job: 46502d4d-138e-4410-8e17-b803c3601169"}
+{"time": "2026-02-18 14:52:42,381", "level": "ERROR", "message": "Job 46502d4d-138e-4410-8e17-b803c3601169 error: document too short after normalization"}
+{"time": "2026-02-18 14:52:42,385", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 46502d4d-138e-4410-8e17-b803c3601169"}
+{"time": "2026-02-18 14:52:42,408", "level": "INFO", "message": "Picked job: 3fcde662-fc49-4ac1-be05-37d8fb63b746"}
+{"time": "2026-02-18 14:52:42,418", "level": "ERROR", "message": "Job 3fcde662-fc49-4ac1-be05-37d8fb63b746 error: document too short after normalization"}
+{"time": "2026-02-18 14:52:42,420", "level": "WARNING", "message": "Retrying job 3fcde662-fc49-4ac1-be05-37d8fb63b746 after backoff..."}
+{"time": "2026-02-18 14:52:44,640", "level": "INFO", "message": "Picked job: 3fcde662-fc49-4ac1-be05-37d8fb63b746"}
+{"time": "2026-02-18 14:52:44,644", "level": "ERROR", "message": "Job 3fcde662-fc49-4ac1-be05-37d8fb63b746 error: document too short after normalization"}
+{"time": "2026-02-18 14:52:44,647", "level": "WARNING", "message": "Retrying job 3fcde662-fc49-4ac1-be05-37d8fb63b746 after backoff..."}
+{"time": "2026-02-18 14:52:48,836", "level": "INFO", "message": "Picked job: 3fcde662-fc49-4ac1-be05-37d8fb63b746"}
+{"time": "2026-02-18 14:52:48,840", "level": "ERROR", "message": "Job 3fcde662-fc49-4ac1-be05-37d8fb63b746 error: document too short after normalization"}
+{"time": "2026-02-18 14:52:48,843", "level": "ERROR", "message": "Job permanently FAILED and moved to DLQ: 3fcde662-fc49-4ac1-be05-37d8fb63b746"}
+{"time": "2026-02-18 14:52:48,866", "level": "INFO", "message": "Picked job: 7015e2d4-cf74-46c3-ac4e-5672819b422e"}
+{"time": "2026-02-18 14:52:48,895", "level": "INFO", "message": "Job COMPLETED successfully: 7015e2d4-cf74-46c3-ac4e-5672819b422e"}
+{"time": "2026-02-18 14:52:48,917", "level": "INFO", "message": "Picked job: e4371b6a-c3e6-48ab-aed3-48142342d6c9"}
+{"time": "2026-02-18 14:52:48,941", "level": "INFO", "message": "Job COMPLETED successfully: e4371b6a-c3e6-48ab-aed3-48142342d6c9"}

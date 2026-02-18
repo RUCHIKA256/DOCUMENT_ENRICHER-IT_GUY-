@@ -1,0 +1,37 @@
+version: "3.9"
+
+services:
+  api:
+    build:
+      context: ./api
+      dockerfile: Dockerfile
+    container_name: document_enricher_api
+    ports:
+      - "4000:4000"
+    environment:
+      - PORT=4000
+      - SQLITE_DB=/data/document_enricher.db
+    volumes:
+      - sqlite_data:/data
+    restart: always
+
+  worker:
+    build:
+      context: ./worker
+      dockerfile: Dockerfile
+    container_name: document_enricher_worker
+    environment:
+      - SQLITE_DB=/data/document_enricher.db
+      - POLL_INTERVAL=2
+      - MAX_ATTEMPTS=3
+      - MOCK_LLM=TRUE
+      # Uncomment if using real Gemini
+      # - GEMINI_API_KEY=your_api_key_here
+    volumes:
+      - sqlite_data:/data
+    depends_on:
+      - api
+    restart: always
+
+volumes:
+  sqlite_data:
